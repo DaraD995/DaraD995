@@ -8,6 +8,7 @@ MPhys Physics student at Magdalen College, Oxford, graduating 2029. Interested i
 - **[Puzzles](https://github.com/DaraD995/Puzzles)** — Puzzles
 - **[Neural Network](https://github.com/DaraD995/Neural-Networks)** — Created a multi-layer perceptron from scratch using NumPy matrix operations. Using my own maths for backpropogation of arbitrary network geometries.
 - **[Stock Pitch](https://github.com/DaraD995/Bruker-Long-Pitch)** - stock pitch: Bruker Long
+- **[Stellar Dynamics Perturbation](https://github.com/DaraD995/TodaPotentialPerturbation)** - Code to see whether the non-integrable Henon-Heiles hamiltonian may be represented as a perturbed Toda hamiltonian.
 
 ## Tools & Languages
 
